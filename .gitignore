@@ -1,0 +1,15 @@
+data/
+knowledge/
+inbox/
+models/
+*.gguf
+*.log
+*.tmp
+*.env
+__pycache__/
+*.pyc
+owner.json
+usage_log.json
+connectors.json
+brain/pocketdev-1/
+brain/backups/

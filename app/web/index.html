@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="pm-token" content="__TOKEN__">
+<title>PocketMind 1 — Offline AI</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="sd">
+      <p class="sd-name">PocketMind 1</p>
+      <p class="sd-line">Public User Edition</p>
+      <p class="sd-line">100% offline · zero API keys</p>
+    </div>
+    <nav class="tabs">
+      <button type="button" data-tab="chat" aria-current="page">Chat</button>
+      <button type="button" data-tab="memory">Memory</button>
+      <button type="button" data-tab="files">Files</button>
+    </nav>
+  </aside>
+  <main>
+    <section id="tab-chat" class="tab chat">
+      <header class="bar"><h1>Chat — PocketMind 1</h1></header>
+      <div id="log" class="log"></div>
+      <form id="composer" class="composer">
+        <textarea id="input" rows="2" placeholder="Ask PocketMind 1, calculate, remember, or search your files..."></textarea>
+        <div class="composer-row"><button type="submit" class="primary">Send</button></div>
+      </form>
+    </section>
+    <section id="tab-memory" class="tab" hidden>
+      <header class="bar"><h1>Memory</h1></header>
+      <div class="columns">
+        <div class="block"><h2>Facts</h2><form data-add="facts" class="inline"><input type="text" name="text" required><button type="submit">Add</button></form><ul id="mem-facts" class="list"></ul></div>
+        <div class="block"><h2>Notes</h2><form data-add="notes" class="inline"><input type="text" name="text" required><button type="submit">Add</button></form><ul id="mem-notes" class="list"></ul></div>
+        <div class="block"><h2>Tasks</h2><form data-add="tasks" class="inline"><input type="text" name="text" required><button type="submit">Add</button></form><ul id="mem-tasks" class="list"></ul></div>
+      </div>
+    </section>
+    <section id="tab-files" class="tab" hidden>
+      <header class="bar"><h1>Files</h1></header>
+      <input type="file" id="upload" multiple>
+      <form id="search-form" class="inline"><input type="search" id="search" placeholder="Search files..."><button type="submit">Search</button></form>
+      <div id="search-results"></div>
+      <ul id="files-list" class="list"></ul>
+    </section>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+ "created": "2026-12-28 16:48",
+ "history": [
+  {
+   "when": "2026-12-28 17:18",
+   "kind": "new beast brain",
+   "accuracy_known": 1.0,
+   "accuracy_reworded": 0.789,
+   "val_loss": 0.0415,
+   "val_perplexity": 1.04,
+   "stress_exact": "21/24",
+   "stage": "pro (pretrain+SFT+DPO)"
+  },
+  {
+   "when": "2026-12-28 17:43",
+   "kind": "continue training (max)",
+   "accuracy_known": 1.0,
+   "accuracy_reworded": 0.789,
+   "val_loss": 0.0576,
+   "val_perplexity": 1.06,
+   "stress_exact": "29/32",
+   "stage": "continued pro (rehearse+SFT+DPO)"
+  },
+  {
+   "when": "2026-12-29 16:48",
+   "kind": "continue training v3 (refs+MCP)",
+   "accuracy_known": 1.0,
+   "accuracy_reworded": 0.878,
+   "val_loss": 0.0252,
+   "val_perplexity": 1.03,
+   "stress_exact": "39/39",
+   "stage": "continued pro v3 (rehearse+SFT+DPO)"
+  }
+ ],
+ "preset": "pro",
+ "eval": {
+  "accuracy_known": 1.0,
+  "accuracy_reworded": 0.878,
+  "val_loss": 0.0252,
+  "val_perplexity": 1.03,
+  "stress_exact": "39/39",
+  "stage": "continued pro v3 (rehearse+SFT+DPO)"
+ }
+}
