@@ -20,6 +20,15 @@ python app/run.py
 ```
 Your browser opens at `http://127.0.0.1:8765/`.
 
+## Optional FreeLLMAPI Fallback (Off by Default)
+PocketMind stays 100% offline with zero API keys unless you explicitly export `FREELLMAPI_API_KEY` (and optional `FREELLMAPI_URL`, default `http://127.0.0.1:3001`, plus optional `FREELLMAPI_MODEL`, default `auto`):
+```bash
+export FREELLMAPI_URL="http://127.0.0.1:3001"
+export FREELLMAPI_API_KEY="freellmapi-your-unified-key"
+python app/run.py
+```
+See `.env.example`. Never commit real keys.
+
 ## Security
 See [SECURITY.md](SECURITY.md). PocketMind binds only to `127.0.0.1`, validates `Host` & `Origin`, enforces a per-run random CSRF token checked in constant time, applies strict CSP & framing headers, renders all data via text nodes (no `innerHTML`), and stores files atomically.
 
