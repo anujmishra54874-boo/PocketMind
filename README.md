@@ -21,9 +21,9 @@ python app/run.py
 Your browser opens at `http://127.0.0.1:8765/`.
 
 ## Optional FreeLLMAPI Fallback (Off by Default)
-PocketMind stays 100% offline with zero API keys unless you explicitly export `FREELLMAPI_API_KEY` (and optional `FREELLMAPI_URL`, default `http://127.0.0.1:3001`, plus optional `FREELLMAPI_MODEL`, default `auto`):
+PocketMind stays 100% offline with zero API keys unless you explicitly export `FREELLMAPI_API_KEY` (and optional `FREELLMAPI_URL`, default `https://freellmapi-889981044895.asia-south1.run.app`, plus optional `FREELLMAPI_MODEL`, default `auto`):
 ```bash
-export FREELLMAPI_URL="http://127.0.0.1:3001"
+export FREELLMAPI_URL="https://freellmapi-889981044895.asia-south1.run.app"
 export FREELLMAPI_API_KEY="freellmapi-your-unified-key"
 python app/run.py
 ```

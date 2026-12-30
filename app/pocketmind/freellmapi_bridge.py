@@ -2,7 +2,7 @@
 
 PocketMind Public User Edition stays 100% offline unless the user explicitly
 sets FREELLMAPI_API_KEY (and optionally FREELLMAPI_URL, default
-http://127.0.0.1:3001) in their environment. Keys are never stored or logged.
+https://freellmapi-889981044895.asia-south1.run.app) in their environment. Keys are never stored or logged.
 """
 from __future__ import annotations
 
@@ -13,9 +13,9 @@ import urllib.request
 
 
 def _chat_endpoint() -> str:
-    raw = os.environ.get("FREELLMAPI_URL", "http://127.0.0.1:3001").strip().rstrip("/")
+    raw = os.environ.get("FREELLMAPI_URL", "https://freellmapi-889981044895.asia-south1.run.app").strip().rstrip("/")
     if not raw:
-        raw = "http://127.0.0.1:3001"
+        raw = "https://freellmapi-889981044895.asia-south1.run.app"
     return f"{raw}/chat/completions" if raw.endswith("/v1") else f"{raw}/v1/chat/completions"
 
 
