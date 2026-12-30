@@ -22,7 +22,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from . import __version__, calculator, config, safety, starter, timeparse, units
+from . import __version__, calculator, config, freellmapi_bridge, safety, starter, timeparse, units
 from .brain import Brain
 from .knowledge import SUPPORTED, UnreadableFile
 from .memory import Memory
@@ -145,6 +145,9 @@ class UserApp:
             res = self.brain.generate([("user", text)], temperature=0.0, max_new_tokens=96)
             if res.text and res.avg_logprob >= -0.65:
                 return res.text, "pocketmind-1"
+        external = freellmapi_bridge.try_ask(text)
+        if external:
+            return external, "freellmapi"
         return "I am not sure about that yet. Try asking a general question, math sum, or adding files to search.", "pocketmind-1"
 
 
